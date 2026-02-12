@@ -1,8 +1,10 @@
-[English](README.md) | [한국어](README_ko.md)
+[English](README.md) | [한국어](README_kr.md)
 
 # Scouter Plugin Server Alert - Discord
 
 [Scouter APM](https://github.com/scouter-project/scouter) 서버 플러그인으로, 알림을 Discord 웹훅을 통해 전송합니다.
+
+[scouter-plugin-server-null](https://github.com/scouter-project/scouter-plugin-server-null)을 기반으로 제작되었습니다.
 
 ## 기능
 
@@ -75,4 +77,4 @@ API 응답 시간이 설정된 임계값을 초과했을 때 발생합니다.
 
 이 프로젝트는 [Apache License 2.0](LICENSE)에 따라 라이선스가 부여됩니다.
 
-[Scouter APM](https://github.com/scouter-project/scouter) 기반으로 제작되었습니다.
+[Scouter APM](https://github.com/scouter-project/scouter) 및 [scouter-plugin-server-null](https://github.com/scouter-project/scouter-plugin-server-null)을 기반으로 제작되었습니다.

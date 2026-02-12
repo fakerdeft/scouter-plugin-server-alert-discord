@@ -1,8 +1,10 @@
-[English](README.md) | [한국어](README_ko.md)
+[English](README.md) | [한국어](README_kr.md)
 
 # Scouter Plugin Server Alert - Discord
 
 A [Scouter APM](https://github.com/scouter-project/scouter) server plugin that sends alert notifications to Discord via webhook.
+
+Based on [scouter-plugin-server-null](https://github.com/scouter-project/scouter-plugin-server-null).
 
 ## Features
 
@@ -75,4 +77,4 @@ Triggered when an API response time exceeds the configured threshold.
 
 This project is licensed under the [Apache License 2.0](LICENSE).
 
-Based on [Scouter APM](https://github.com/scouter-project/scouter).
+Based on [Scouter APM](https://github.com/scouter-project/scouter) and [scouter-plugin-server-null](https://github.com/scouter-project/scouter-plugin-server-null).
