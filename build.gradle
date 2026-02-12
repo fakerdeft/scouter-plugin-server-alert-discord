@@ -1,0 +1,23 @@
+plugins {
+    id 'java'
+}
+
+group = 'scouter.plugin.server.alert'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    compileOnly 'io.github.scouter-project:scouter-server:1.8.3'
+}
+
+jar {
+    archiveFileName = 'scouter-plugin-server-alert-discord.jar'
+}
